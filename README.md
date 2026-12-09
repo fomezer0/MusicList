@@ -41,3 +41,7 @@ O projeto utiliza uma arquitetura dividida em três partes principais:
 5. Em outro terminal, execute `streamlit run app.py`.
 
 A documentação interativa da API pode ser acessada em `http://localhost:8000/docs`.
+
+Observações
+
+O projeto ainda está em desenvolvimento. Algumas partes da interface e funcionalidades de autorização e controle de acesso ainda precisam ser implementadas ou aprimoradas.
